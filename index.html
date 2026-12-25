@@ -37,7 +37,15 @@ section{padding:78px 20px;max-width:1050px;margin:auto}
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
 .photo{background:white;padding:10px 10px 17px;box-shadow:0 8px 24px #67474a14;transform:rotate(var(--r));transition:.25s}
 .photo:hover{transform:rotate(0) translateY(-5px)}
-.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;background:#f3e1df;display:block}
+.photo img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    border: 5px solid #fff;
+    box-sizing: border-box;
+}
 .photo figcaption{text-align:center;font-family:'Playfair Display',serif;font-style:italic;padding-top:12px;color:#87666a}
 .photo .placeholder{aspect-ratio:4/5;display:grid;place-items:center;text-align:center;padding:15px;background:linear-gradient(145deg,#f5e2df,#f9eee7);color:#9b7378;font-size:.9rem}
 .cake-wrap{text-align:center;background:#fff5f2;border-radius:28px;padding:38px 15px 45px;border:1px solid #f0dedd}
