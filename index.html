@@ -5,13 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#f8e8e8">
 <title>For Sakshi ♡</title>
-@media (max-width: 650px) {
+@media (max-width: 700px) {
     .gallery {
         grid-template-columns: 1fr;
-        max-width: 320px;
-        margin: auto;
+        max-width: 420px;
+        gap: 20px;
     }
-}    
+
+    .photo img {
+        height: 320px;
+    }
+} 
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap');
 :root{--pink:#f4d9dc;--rose:#bd747f;--ink:#4e3b3d;--cream:#fffaf5;--paper:#fffdf9}
@@ -44,19 +48,29 @@ section{padding:78px 20px;max-width:1050px;margin:auto}
 .gallery {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 22px;
-    align-items: center;
+    gap: 25px;
+    width: 100%;
+    max-width: 1100px;
+    margin: 35px auto;
+    align-items: stretch;
 }
-.photo{background:white;padding:10px 10px 17px;box-shadow:0 8px 24px #67474a14;transform:rotate(var(--r));transition:.25s}
+.photo {
+    width: 100%;
+    min-width: 0;
+    background: #fff;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(80, 40, 50, 0.12);
+    box-sizing: border-box;
+}
 .photo:hover{transform:rotate(0) translateY(-5px)}
 .photo img {
     width: 100%;
-    height: 260px;
+    height: 350px;
     object-fit: cover;
     object-position: center;
     display: block;
-    border: 5px solid #fff;
-    box-sizing: border-box;
+    border-radius: 7px;
 }
 .photo figcaption{text-align:center;font-family:'Playfair Display',serif;font-style:italic;padding-top:12px;color:#87666a}
 .photo .placeholder{aspect-ratio:4/5;display:grid;place-items:center;text-align:center;padding:15px;background:linear-gradient(145deg,#f5e2df,#f9eee7);color:#9b7378;font-size:.9rem}
